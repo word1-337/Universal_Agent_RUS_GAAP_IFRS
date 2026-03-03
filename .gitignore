@@ -1,0 +1,20 @@
+# Outputs
+ifrs_output/
+_mineru_raw/
+
+# PDF files (confidential reports)
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE / system
+.claude/
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
